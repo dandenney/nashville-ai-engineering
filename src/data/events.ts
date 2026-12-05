@@ -21,11 +21,11 @@ export const events: Event[] = [
   {
     id: '312408910',
     title: 'Join the Data and AI Holiday Party!',
-    description: 'The Data and AI Holiday party falls on our date so we\'ll join the fun! Let\'s end the year with food, drink, and chatting about what we\'ve learned.\n\nPlease register with their link: https://luma.com/141dmuf4',
-    descriptionHtml: '<p>The Data and AI Holiday party falls on our date so we&#39;ll join the fun! Let&#39;s end the year with food, drink, and chatting about what we&#39;ve learned.</p>\n<p>Please register with their link: <a href="https://luma.com/141dmuf4" target="_blank" rel="noopener noreferrer">https://luma.com/141dmuf4</a></p>',
-    descriptionBodyHtml: '<p>The Data and AI Holiday party falls on our date so we&#39;ll join the fun! Let&#39;s end the year with food, drink, and chatting about what we&#39;ve learned.</p>\n<p>Please register with their link: <a href="https://luma.com/141dmuf4" target="_blank" rel="noopener noreferrer">https://luma.com/141dmuf4</a></p>',
+    description: 'The Data and AI Holiday party falls on our date so we\'ll join the fun! Let\'s end the year with food, drink, and chatting about what we\'ve learned.\n\nThis party is across multiple meetups. So, for an accurate headcount, everyone please register with this link: https://luma.com/141dmuf4',
+    descriptionHtml: '<p>The Data and AI Holiday party falls on our date so we&#39;ll join the fun! Let&#39;s end the year with food, drink, and chatting about what we&#39;ve learned.</p>\n<p>This party is across multiple meetups. So, for an accurate headcount, everyone please register with this link: <a href="https://luma.com/141dmuf4" target="_blank" rel="noopener noreferrer">https://luma.com/141dmuf4</a></p>',
+    descriptionBodyHtml: '<p>The Data and AI Holiday party falls on our date so we&#39;ll join the fun! Let&#39;s end the year with food, drink, and chatting about what we&#39;ve learned.</p>\n<p>This party is across multiple meetups. So, for an accurate headcount, everyone please register with this link: <a href="https://luma.com/141dmuf4" target="_blank" rel="noopener noreferrer">https://luma.com/141dmuf4</a></p>',
     date: '2026-12-16T18:00:00-06:00',
-    location: 'AI Freedom Lab, 1912 21st Ave S, Nashville, TN',
+    location: 'Vaco, 5501 Virginia Way Ste 120, Brentwood, TN 37027, USA, Brentwood, TN',
     currentRSVPs: 36,
     registrationUrl: 'https://www.meetup.com/artificialintelligencers/events/312408910/',
     bgPath: 'bg-vicuna-13b.webp'
